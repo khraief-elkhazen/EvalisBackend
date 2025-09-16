@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+bcrypt
+pyotp
+pyjwt
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
